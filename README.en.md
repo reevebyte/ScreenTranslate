@@ -17,11 +17,28 @@
   <a href="https://github.com/reevebyte/ScreenTranslate/issues/new">Report an issue</a>
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="840" alt="ScreenTranslate demo showing in-place overlay translation, full-page translation, and the quick translation window">
+</p>
+<p align="center">
+  <sub>In-place overlay translation for selections or full pages · Toggle & drag results · Quick translation window via shortcut</sub>
+</p>
+
+## Features
+
+- **Translate in place:** select any screen region or full page and read the translation right where it sits. Zoom, drag, toggle original text, and correct recognized text.
+- **Side-by-side text:** read the source and translation together, edit the source, translate again, or copy either pane.
+- **Quick translation:** summon a compact floating window with a shortcut, then type or paste text.
+- **Choose your services:** configure translation and OCR separately, including OpenAI-compatible endpoints, dedicated translation APIs, local OCR, and cloud OCR.
+- **Reading and updates:** light and dark themes, adjustable font size, Simplified Chinese and English interfaces, and in-app updates.
+
+<div align="center">
+
 | Light · Services | Dark · Settings and updates |
 | :---: | :---: |
-| <img src="docs/screenshots/services.png" width="380" alt="Light Services page with separate translation and OCR configuration"> | <img src="docs/screenshots/about.png" width="380" alt="Dark About page with automatic updates and version checks"> |
+| <img src="docs/screenshots/services.png" width="400" alt="Light Services page with separate translation and OCR configuration"> | <img src="docs/screenshots/about.png" width="400" alt="Dark About page with automatic updates and version checks"> |
 
-Screenshots show the native Windows application client area. Both Simplified Chinese and English interfaces are available.
+</div>
 
 ## Download and install
 
@@ -38,25 +55,20 @@ Open the **[latest release](https://github.com/reevebyte/ScreenTranslate/release
 
 Native interactions have been verified on Windows. macOS and Linux builds are available; the complete experience still needs verification on those systems.
 
-> ### macOS first-run guide
->
-> Because this project does not use a commercial Apple Developer certificate, macOS Gatekeeper may display a message such as "cannot be opened because the developer cannot be verified" or "is damaged and cannot be opened":
->
-> - **Option 1 (Control-click):** Drag the app into Applications, hold `Control` while right-clicking `ScreenTranslate.app`, select "Open", and confirm by clicking "Open".
-> - **Option 2 (Terminal command):** Open Terminal and run the following command to remove the quarantine flag:
->   ```sh
->   xattr -cr /Applications/ScreenTranslate.app
->   ```
->
-> *Note: After granting Screen Recording permission in System Settings, completely quit the application (`Cmd + Q` or Tray -> Quit) and restart it for the permission to take effect.*
+<details>
+<summary><strong>macOS first-run guide</strong> (if Gatekeeper blocks launch or Screen Recording permission does not apply)</summary>
 
-## Features
+Because this project does not use a commercial Apple Developer certificate, macOS Gatekeeper may display a message such as "cannot be opened because the developer cannot be verified" or "is damaged and cannot be opened":
 
-- **Translate in place:** select screen text and view the translation at the same location. Zoom, drag and correct recognized text.
-- **Side-by-side text:** read the source and translation together, edit the source, translate again or copy either pane.
-- **Quick translation:** bring up a compact window with a shortcut, then type or paste text.
-- **Choose your services:** configure translation and OCR separately, including OpenAI-compatible endpoints, dedicated translation APIs, local OCR and cloud OCR.
-- **Reading and updates:** light and dark themes, adjustable font size, Chinese and English interfaces, and in-app updates.
+- **Option 1 (Control-click):** Drag the app into Applications, hold `Control` while right-clicking `ScreenTranslate.app`, select "Open", and confirm by clicking "Open".
+- **Option 2 (Terminal command):** Open Terminal and run the following command to remove the quarantine flag:
+  ```sh
+  xattr -cr /Applications/ScreenTranslate.app
+  ```
+
+*Note: After granting Screen Recording permission in System Settings, completely quit the application (`Cmd + Q` or Tray -> Quit) and restart it for the permission to take effect.*
+
+</details>
 
 ## Quick start
 
